@@ -5,12 +5,12 @@
       "description": "Raspberry Pi OS with the Estoki kiosk: your household's stock and what to use first, on a Raspberry Pi 5 with the Touch Display 2 and a barcode scanner.",
       "icon": "https://estokiapp.com/kiosk/icon.png",
       "website": "https://estokiapp.com/kiosk/",
-      "url": "https://github.com/4FreedomHub/estoki-kiosk-releases/releases/download/v7-squirtle/estoki-kiosk-v7-squirtle.img.xz",
-      "extract_size": 7818182656,
-      "extract_sha256": "34dca102a2e823b2dd1ff471c9beb35ad11247682a64491485acda49152196c8",
-      "image_download_size": 1506541544,
-      "image_download_sha256": "51cdb98c81c304fcba49f03df58c20b6c7ae3ed2b4f23ebce010d461eb252e5e",
-      "release_date": "2026-11-13",
+      "url": "https://github.com/4FreedomHub/estoki-kiosk-releases/releases/download/v8-wartortle/estoki-kiosk-v8-wartortle.img.xz",
+      "extract_size": 6895435776,
+      "extract_sha256": "51d19d9ba24287e6980303a122906e4041d9d615f1dba2ab0cad3749610c91de",
+      "image_download_size": 1315511564,
+      "image_download_sha256": "d40ed50baa62c053250447f081fae1074e070bac6e480a338ea7d8f679c4355c",
+      "release_date": "2026-12-04",
       "init_format": "cloudinit-rpi",
       "devices": [
         "pi5-64bit"
